@@ -2,10 +2,6 @@ name: GigaChat practical run
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/gigachat.yml'
 
 permissions:
   contents: read
@@ -14,11 +10,11 @@ jobs:
   collect-responses:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env:
-      GIGA_KEY: ${{ secrets.GIGA_KEY }}
     steps:
       - name: Check that the GigaChat key is configured
         id: key
+        env:
+          GIGA_KEY: ${{ secrets.GIGA_KEY }}
         shell: bash
         run: |
           if [ -z "$GIGA_KEY" ]; then
@@ -38,6 +34,8 @@ jobs:
         if: steps.key.outputs.configured == 'true'
         run: python -m pip install -r requirements.txt
       - name: Run the notebook and check all 45 responses
+        env:
+          GIGA_KEY: ${{ secrets.GIGA_KEY }}
         if: steps.key.outputs.configured == 'true'
         run: |
           jupyter nbconvert --to notebook --execute llm_work.ipynb \
