@@ -12,31 +12,24 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Check that the GigaChat key is configured
-        id: key
         env:
-          GIGA_KEY: ${{ secrets.GIGA_KEY }}
+          GIGA_KEY: ${{ secrets.GIGA_KEY || secrets.GIGACHAT_CREDENTIALS }}
         shell: bash
         run: |
           if [ -z "$GIGA_KEY" ]; then
-            echo 'configured=false' >> "$GITHUB_OUTPUT"
-            echo '::notice::Add the GIGA_KEY Actions secret to run GigaChat.'
-          else
-            echo 'configured=true' >> "$GITHUB_OUTPUT"
+            echo '::error::This job cannot read GIGA_KEY or GIGACHAT_CREDENTIALS from GitHub Actions secrets.'
+            exit 1
           fi
       - uses: actions/checkout@v4
-        if: steps.key.outputs.configured == 'true'
       - uses: actions/setup-python@v5
-        if: steps.key.outputs.configured == 'true'
         with:
           python-version: '3.11'
           cache: pip
       - name: Install notebook dependencies
-        if: steps.key.outputs.configured == 'true'
         run: python -m pip install -r requirements.txt
       - name: Run the notebook and check all 45 responses
         env:
-          GIGA_KEY: ${{ secrets.GIGA_KEY }}
-        if: steps.key.outputs.configured == 'true'
+          GIGA_KEY: ${{ secrets.GIGA_KEY || secrets.GIGACHAT_CREDENTIALS }}
         run: |
           jupyter nbconvert --to notebook --execute llm_work.ipynb \
             --output llm_work_gigachat.ipynb --ExecutePreprocessor.timeout=900
@@ -54,7 +47,6 @@ jobs:
           print(run['metrics'])
           PY
       - uses: actions/upload-artifact@v4
-        if: steps.key.outputs.configured == 'true'
         with:
           name: gigachat-variant-01
           if-no-files-found: error
