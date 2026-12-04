@@ -29,6 +29,8 @@ jupyter notebook llm_work.ipynb
 
 При запуске без ключа ноутбук считывает сохранённые ответы и пересчитывает метрики. Новый прогон через GigaChat-2 запускается при заданном `GIGA_KEY` в локальном `.env`, результаты сохраняются отдельно в `results_01_gigachat.json` и `results_01_gigachat.csv`.
 
+В GitHub Actions тот же прогон запускается через workflow [GigaChat practical run](.github/workflows/gigachat.yml) с секретом репозитория `GIGA_KEY`. Ноутбук и обе таблицы сохраняются в артефакт `gigachat-variant-01`.
+
 Для повторения прогона Qwen используйте `llama-server` из [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b6800) и [GGUF Q4_K_M модели Qwen3-4B-Instruct-2507](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF). Запустите модель на локальном API:
 
 ```bash
