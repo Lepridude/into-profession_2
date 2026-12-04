@@ -4,3 +4,4 @@ langchain-gigachat
 pandas
 pydantic
 python-dotenv
+requests>=2.31

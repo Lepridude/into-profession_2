@@ -1,0 +1,696 @@
+{
+  "provider": "llama.cpp",
+  "model": "Qwen3-4B-Instruct-2507",
+  "source_sha256": "2131fa57b816703f11c7f645db0b4d104ea210a0af934d201cf6b1129ab44b7c",
+  "metrics": {
+    "matches": {
+      "basic_match": 12,
+      "few_shot_match": 14,
+      "count_adults": 11,
+      "count_children": 15,
+      "start_date": 15,
+      "nights": 9,
+      "price_per_day": 15
+    },
+    "mean_field_accuracy": 0.8666666666666667,
+    "valid_json": 15,
+    "total": 15
+  },
+  "rows": [
+    {
+      "id": 1,
+      "basic": {
+        "raw": "4",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "4",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": null,\n  \"count_children\": null,\n  \"start_date\": \"01.08\",\n  \"nights\": 11,\n  \"price_per_day\": null,\n  \"remarks\": \"с бассейном\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 4,
+        "basic_count": 4,
+        "few_shot_count": 4,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "01.08",
+          "nights": 11,
+          "price_per_day": null,
+          "remarks": "с бассейном"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "01.08",
+          "nights": 11,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 2,
+      "basic": {
+        "raw": "2",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "2",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": null,\n  \"count_children\": null,\n  \"start_date\": \"01.09\",\n  \"nights\": 7,\n  \"price_per_day\": null,\n  \"remarks\": \"два взрослых, двухместный номер, в Олимпийской деревне или рядом, предложения в лс\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 2,
+        "basic_count": 2,
+        "few_shot_count": 2,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "01.09",
+          "nights": 7,
+          "price_per_day": null,
+          "remarks": "два взрослых, двухместный номер, в Олимпийской деревне или рядом, предложения в лс"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": null,
+          "start_date": "01.09",
+          "nights": 7,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": false,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 3,
+      "basic": {
+        "raw": "2",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "2",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 1,\n  \"count_children\": 1,\n  \"start_date\": \"11.08\",\n  \"nights\": 11,\n  \"price_per_day\": null,\n  \"remarks\": null\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 2,
+        "basic_count": 2,
+        "few_shot_count": 2,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 1,
+          "count_children": 1,
+          "start_date": "11.08",
+          "nights": 11,
+          "price_per_day": null,
+          "remarks": null
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 1,
+          "count_children": 1,
+          "start_date": "11.08",
+          "nights": 11,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 4,
+      "basic": {
+        "raw": "3",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "3",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 1,\n  \"count_children\": null,\n  \"start_date\": \"08.07\",\n  \"nights\": 7,\n  \"price_per_day\": null,\n  \"remarks\": \"у пляжа \\\"Ривьера\\\", максимально близко к морю\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 3,
+        "basic_count": 3,
+        "few_shot_count": 3,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 1,
+          "count_children": null,
+          "start_date": "08.07",
+          "nights": 7,
+          "price_per_day": null,
+          "remarks": "у пляжа \"Ривьера\", максимально близко к морю"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "08.07",
+          "nights": 7,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": false,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 5,
+      "basic": {
+        "raw": "6",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "6",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 4,\n  \"start_date\": null,\n  \"nights\": null,\n  \"price_per_day\": null,\n  \"remarks\": \"Желательно отдельная квартира\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 6,
+        "basic_count": 6,
+        "few_shot_count": 6,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 4,
+          "start_date": null,
+          "nights": null,
+          "price_per_day": null,
+          "remarks": "Желательно отдельная квартира"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 4,
+          "start_date": null,
+          "nights": null,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 6,
+      "basic": {
+        "raw": "3",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "3",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 3,\n  \"count_children\": null,\n  \"start_date\": \"04.08\",\n  \"nights\": null,\n  \"price_per_day\": null,\n  \"remarks\": \"Со своим сан узлом и желательно с балконом. Не больше 10 мин до моря. По приемлемым ценам.\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 3,
+        "basic_count": 3,
+        "few_shot_count": 3,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 3,
+          "count_children": null,
+          "start_date": "04.08",
+          "nights": null,
+          "price_per_day": null,
+          "remarks": "Со своим сан узлом и желательно с балконом. Не больше 10 мин до моря. По приемлемым ценам."
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 3,
+          "count_children": null,
+          "start_date": "04.08",
+          "nights": 10,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 7,
+      "basic": {
+        "raw": "6",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "4",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 2,\n  \"start_date\": \"11.08\",\n  \"nights\": 12,\n  \"price_per_day\": null,\n  \"remarks\": \"эконом\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 4,
+        "basic_count": 6,
+        "few_shot_count": 4,
+        "basic_match": false,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "11.08",
+          "nights": 12,
+          "price_per_day": null,
+          "remarks": "эконом"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "11.08",
+          "nights": 12,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 8,
+      "basic": {
+        "raw": "3",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "3",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 1,\n  \"start_date\": \"25.04\",\n  \"nights\": 11,\n  \"price_per_day\": null,\n  \"remarks\": \"Душ и туалет в номере\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 3,
+        "basic_count": 3,
+        "few_shot_count": 3,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 1,
+          "start_date": "25.04",
+          "nights": 11,
+          "price_per_day": null,
+          "remarks": "Душ и туалет в номере"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 1,
+          "start_date": "25.04",
+          "nights": 10,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 9,
+      "basic": {
+        "raw": "2",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "2",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": null,\n  \"start_date\": \"24.07\",\n  \"nights\": 10,\n  \"price_per_day\": null,\n  \"remarks\": \"эконом\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 2,
+        "basic_count": 2,
+        "few_shot_count": 2,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": null,
+          "start_date": "24.07",
+          "nights": 10,
+          "price_per_day": null,
+          "remarks": "эконом"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": null,
+          "start_date": "24.07",
+          "nights": 8,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 10,
+      "basic": {
+        "raw": "3",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "3",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 3,\n  \"count_children\": null,\n  \"start_date\": \"25.07\",\n  \"nights\": 10,\n  \"price_per_day\": null,\n  \"remarks\": null\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 3,
+        "basic_count": 3,
+        "few_shot_count": 3,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 3,
+          "count_children": null,
+          "start_date": "25.07",
+          "nights": 10,
+          "price_per_day": null,
+          "remarks": null
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "25.07",
+          "nights": 10,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": false,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 11,
+      "basic": {
+        "raw": "6",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "4",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 2,\n  \"start_date\": \"04.07\",\n  \"nights\": 20,\n  \"price_per_day\": null,\n  \"remarks\": null\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 4,
+        "basic_count": 6,
+        "few_shot_count": 4,
+        "basic_match": false,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "04.07",
+          "nights": 20,
+          "price_per_day": null,
+          "remarks": null
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "04.07",
+          "nights": 20,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 12,
+      "basic": {
+        "raw": "2",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "2",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": null,\n  \"count_children\": null,\n  \"start_date\": \"22.07\",\n  \"nights\": null,\n  \"price_per_day\": null,\n  \"remarks\": \"2-х местный\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 2,
+        "basic_count": 2,
+        "few_shot_count": 2,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": null,
+          "count_children": null,
+          "start_date": "22.07",
+          "nights": null,
+          "price_per_day": null,
+          "remarks": "2-х местный"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": null,
+          "start_date": "22.07",
+          "nights": 9,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": false,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 13,
+      "basic": {
+        "raw": "4",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "3",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 2,\n  \"start_date\": \"29.06\",\n  \"nights\": null,\n  \"price_per_day\": null,\n  \"remarks\": \"под ключ\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 4,
+        "basic_count": 4,
+        "few_shot_count": 3,
+        "basic_match": true,
+        "few_shot_match": false,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "29.06",
+          "nights": null,
+          "price_per_day": null,
+          "remarks": "под ключ"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 2,
+          "start_date": "29.06",
+          "nights": null,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": true,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 14,
+      "basic": {
+        "raw": "6",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "5",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 2,\n  \"count_children\": 3,\n  \"start_date\": \"10.08\",\n  \"nights\": null,\n  \"price_per_day\": 3500,\n  \"remarks\": \"не далеко от моря, анимация, желательно бассейн, детская площадка\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 5,
+        "basic_count": 6,
+        "few_shot_count": 5,
+        "basic_match": false,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 2,
+          "count_children": 3,
+          "start_date": "10.08",
+          "nights": null,
+          "price_per_day": 3500,
+          "remarks": "не далеко от моря, анимация, желательно бассейн, детская площадка"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 2,
+          "count_children": 3,
+          "start_date": "10.08",
+          "nights": 13,
+          "price_per_day": 3500
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    },
+    {
+      "id": 15,
+      "basic": {
+        "raw": "1",
+        "error": null
+      },
+      "few_shot": {
+        "raw": "1",
+        "error": null
+      },
+      "structured": {
+        "raw": "{\n  \"count_adults\": 1,\n  \"count_children\": null,\n  \"start_date\": \"26.05\",\n  \"nights\": null,\n  \"price_per_day\": null,\n  \"remarks\": \"Рядом с санаторием Бирюза. На одного человека и две маленькие собачки\"\n}",
+        "error": null
+      },
+      "evaluation": {
+        "expected_guests": 1,
+        "basic_count": 1,
+        "few_shot_count": 1,
+        "basic_match": true,
+        "few_shot_match": true,
+        "parsed_fields": {
+          "count_adults": 1,
+          "count_children": null,
+          "start_date": "26.05",
+          "nights": null,
+          "price_per_day": null,
+          "remarks": "Рядом с санаторием Бирюза. На одного человека и две маленькие собачки"
+        },
+        "parse_errors": null,
+        "expected_fields": {
+          "count_adults": 1,
+          "count_children": null,
+          "start_date": "26.05",
+          "nights": 19,
+          "price_per_day": null
+        },
+        "field_matches": {
+          "count_adults": true,
+          "count_children": true,
+          "start_date": true,
+          "nights": false,
+          "price_per_day": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+id,expected_guests,basic_raw,few_shot_raw,json_raw,valid_json,basic_match,few_shot_match
+1,4,4,4,"{
+  ""count_adults"": null,
+  ""count_children"": null,
+  ""start_date"": ""01.08"",
+  ""nights"": 11,
+  ""price_per_day"": null,
+  ""remarks"": ""с бассейном""
+}",True,True,True
+2,2,2,2,"{
+  ""count_adults"": null,
+  ""count_children"": null,
+  ""start_date"": ""01.09"",
+  ""nights"": 7,
+  ""price_per_day"": null,
+  ""remarks"": ""два взрослых, двухместный номер, в Олимпийской деревне или рядом, предложения в лс""
+}",True,True,True
+3,2,2,2,"{
+  ""count_adults"": 1,
+  ""count_children"": 1,
+  ""start_date"": ""11.08"",
+  ""nights"": 11,
+  ""price_per_day"": null,
+  ""remarks"": null
+}",True,True,True
+4,3,3,3,"{
+  ""count_adults"": 1,
+  ""count_children"": null,
+  ""start_date"": ""08.07"",
+  ""nights"": 7,
+  ""price_per_day"": null,
+  ""remarks"": ""у пляжа \""Ривьера\"", максимально близко к морю""
+}",True,True,True
+5,6,6,6,"{
+  ""count_adults"": 2,
+  ""count_children"": 4,
+  ""start_date"": null,
+  ""nights"": null,
+  ""price_per_day"": null,
+  ""remarks"": ""Желательно отдельная квартира""
+}",True,True,True
+6,3,3,3,"{
+  ""count_adults"": 3,
+  ""count_children"": null,
+  ""start_date"": ""04.08"",
+  ""nights"": null,
+  ""price_per_day"": null,
+  ""remarks"": ""Со своим сан узлом и желательно с балконом. Не больше 10 мин до моря. По приемлемым ценам.""
+}",True,True,True
+7,4,6,4,"{
+  ""count_adults"": 2,
+  ""count_children"": 2,
+  ""start_date"": ""11.08"",
+  ""nights"": 12,
+  ""price_per_day"": null,
+  ""remarks"": ""эконом""
+}",True,False,True
+8,3,3,3,"{
+  ""count_adults"": 2,
+  ""count_children"": 1,
+  ""start_date"": ""25.04"",
+  ""nights"": 11,
+  ""price_per_day"": null,
+  ""remarks"": ""Душ и туалет в номере""
+}",True,True,True
+9,2,2,2,"{
+  ""count_adults"": 2,
+  ""count_children"": null,
+  ""start_date"": ""24.07"",
+  ""nights"": 10,
+  ""price_per_day"": null,
+  ""remarks"": ""эконом""
+}",True,True,True
+10,3,3,3,"{
+  ""count_adults"": 3,
+  ""count_children"": null,
+  ""start_date"": ""25.07"",
+  ""nights"": 10,
+  ""price_per_day"": null,
+  ""remarks"": null
+}",True,True,True
+11,4,6,4,"{
+  ""count_adults"": 2,
+  ""count_children"": 2,
+  ""start_date"": ""04.07"",
+  ""nights"": 20,
+  ""price_per_day"": null,
+  ""remarks"": null
+}",True,False,True
+12,2,2,2,"{
+  ""count_adults"": null,
+  ""count_children"": null,
+  ""start_date"": ""22.07"",
+  ""nights"": null,
+  ""price_per_day"": null,
+  ""remarks"": ""2-х местный""
+}",True,True,True
+13,4,4,3,"{
+  ""count_adults"": 2,
+  ""count_children"": 2,
+  ""start_date"": ""29.06"",
+  ""nights"": null,
+  ""price_per_day"": null,
+  ""remarks"": ""под ключ""
+}",True,True,False
+14,5,6,5,"{
+  ""count_adults"": 2,
+  ""count_children"": 3,
+  ""start_date"": ""10.08"",
+  ""nights"": null,
+  ""price_per_day"": 3500,
+  ""remarks"": ""не далеко от моря, анимация, желательно бассейн, детская площадка""
+}",True,False,True
+15,1,1,1,"{
+  ""count_adults"": 1,
+  ""count_children"": null,
+  ""start_date"": ""26.05"",
+  ""nights"": null,
+  ""price_per_day"": null,
+  ""remarks"": ""Рядом с санаторием Бирюза. На одного человека и две маленькие собачки""
+}",True,True,True
