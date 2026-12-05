@@ -1,0 +1,30 @@
+name: Recalculate Qwen results
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Execute the notebook using saved answers
+        run: |
+          jupyter nbconvert --to notebook --execute llm_work.ipynb \
+            --output llm_work_qwen_replay.ipynb --ExecutePreprocessor.timeout=120
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qwen-replay-variant-01
+          path: llm_work_qwen_replay.ipynb
+          if-no-files-found: error
